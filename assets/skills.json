@@ -1,0 +1,12 @@
+{
+  "title": "Habilidades",
+  "_comment": "Autoevaluación 0-100. VALORES DE EJEMPLO: ajústalos a tu nivel real. Luego ejecuta: python scripts/radar.py --data assets/skills.json -o assets/radar",
+  "axes": [
+    { "label": "Frontend (HTML/CSS)", "value": 80 },
+    { "label": "JavaScript", "value": 70 },
+    { "label": "Backend (Java/PHP)", "value": 70 },
+    { "label": "Bases de datos", "value": 70 },
+    { "label": "Linux y sistemas", "value": 75 },
+    { "label": "Diseño gráfico", "value": 65 }
+  ]
+}

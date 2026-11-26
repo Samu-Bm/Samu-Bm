@@ -1,0 +1,13 @@
+{
+  "title": "Lenguajes",
+  "_comment": "Valores 0-100. VALORES DE EJEMPLO: ajústalos a tu nivel real. Luego ejecuta: python scripts/radar.py --data assets/langmix.json -o assets/radar-langs",
+  "axes": [
+    { "label": "HTML/CSS", "value": 80 },
+    { "label": "JavaScript", "value": 70 },
+    { "label": "Java", "value": 65 },
+    { "label": "PHP", "value": 65 },
+    { "label": "Python", "value": 60 },
+    { "label": "Bash", "value": 65 },
+    { "label": "SQL", "value": 70 }
+  ]
+}
