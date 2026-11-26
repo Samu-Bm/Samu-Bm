@@ -52,8 +52,7 @@ GROUPS = [
         ("netbeans", "NetBeans"), ("pycharm", "PyCharm"),
     ]),
     ("diseno_y_edicion", [
-        ("photoshop", "Photoshop"), ("figma", "Figma"),
-        ("inkscape", "Inkscape"), ("gimp", "GIMP"), ("canva", "Canva"),
+        ("photoshop", "Photoshop"), ("figma", "Figma"), ("gimp", "GIMP"),
     ]),
 ]
 

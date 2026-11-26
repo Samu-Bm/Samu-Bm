@@ -43,7 +43,7 @@ YAML_ROWS = [
     (1, "role", "Estudiante de DAW"),
     (1, "origin", "Talarrubias, Badajoz"),
     (1, "focus", "Frontend · Backend · Bases de datos"),
-    (1, "status", "Aprendiendo · Construyendo · Portfolio"),
+    (1, "status", "Aprendiendo · Construyendo"),
     (1, "toolchain", "VS Code · Eclipse · NetBeans"),
     (0, "stack", ""),
     (1, "web", "HTML · CSS · JavaScript"),

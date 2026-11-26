@@ -17,7 +17,7 @@
 
   <path d="M48 143H604" stroke="#1B2740"/>
 
-  <text x="48" y="167" fill="#8291A8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">context</text>
+  <text x="48" y="167" fill="#8291A8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">origin</text>
   <text x="158" y="167" fill="#F0EBE3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">Talarrubias, Badajoz</text>
 
   <text x="48" y="190" fill="#8291A8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">formacion</text>

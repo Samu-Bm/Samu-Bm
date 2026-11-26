@@ -30,7 +30,7 @@
 ## `$ cat tech-stack.yaml`
 
 <p align="center">
-  <img src="assets/tech-stack.svg" width="960" alt="Tarjeta terminal con el stack de Samuel: HTML, CSS, JavaScript, Java, PHP, MySQL, Python y Bash; Windows, Linux, Ubuntu y Debian; VS Code, Eclipse, NetBeans y PyCharm; Photoshop, Figma, Inkscape, GIMP y Canva">
+  <img src="assets/tech-stack.svg" width="960" alt="Tarjeta terminal con el stack de Samuel: HTML, CSS, JavaScript, Java, PHP, MySQL, Python y Bash; Windows, Linux, Ubuntu y Debian; VS Code, Eclipse, NetBeans y PyCharm; Photoshop, Figma y GIMP">
 </p>
 
 ---
