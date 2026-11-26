@@ -35,11 +35,32 @@
   <text x="170" y="312" fill="#F0EBE3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">Java · PHP · Python · MySQL</text>
 
   <rect x="651" y="78" width="280" height="271" rx="9" fill="#0D1628" stroke="#25344C" stroke-width="1.5"/>
-  <text x="674" y="103" fill="#D97757" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700">city-pop runtime</text>
-  <circle cx="791" cy="190" r="50" fill="#D97757" opacity=".95"/>
-  <path d="M686 189H896M686 202H896M686 215H896M686 228H896M686 241H896" stroke="#0D1628" stroke-width="5" opacity=".9"/>
-  <path d="M686 262C719 235 750 285 786 257S857 237 896 265" fill="none" stroke="#D97757" stroke-width="3" opacity=".9"/>
-  <path d="M686 279C723 252 750 302 789 274S859 258 896 285" fill="none" stroke="#8291A8" stroke-width="2"/>
-  <text x="674" y="311" fill="#8291A8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">status: aprendiendo siempre</text>
-  <text x="674" y="332" fill="#F0EBE3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">branch: portfolio</text>
+  <text x="674" y="103" fill="#D97757" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700">❯ git log --graph</text>
+
+  <g fill="none" stroke="#33425C" stroke-width="2" stroke-linecap="round">
+    <path d="M692 170V290"/>
+    <path d="M692 194C716 194 742 206 742 218M742 218C742 230 716 242 692 242"/>
+    <path d="M692 242C730 242 786 254 786 266M786 266C786 278 730 290 692 290"/>
+  </g>
+
+  <g fill="#0D1628" stroke="#8291A8" stroke-width="1.6">
+    <circle cx="692" cy="194" r="4.5"/>
+    <circle cx="742" cy="218" r="4.5"/>
+    <circle cx="692" cy="242" r="4.5"/>
+    <circle cx="786" cy="266" r="4.5"/>
+    <circle cx="692" cy="290" r="4.5"/>
+  </g>
+  <circle cx="692" cy="170" r="5.5" fill="#D97757"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#8291A8">
+    <text x="806" y="173" fill="#D97757">a1f3c9 visual map</text>
+    <text x="806" y="197">7b2e10 paleta</text>
+    <text x="806" y="221">c3aa41 radares</text>
+    <text x="806" y="245">4d8f2a logos</text>
+    <text x="806" y="269">e5d902 docs</text>
+    <text x="806" y="293">b1a004 init</text>
+  </g>
+
+  <text x="674" y="330" fill="#8291A8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">3 ramas · 6 commits</text>
+  <text x="909" y="330" text-anchor="end" fill="#8291A8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">HEAD → main</text>
 </svg>
